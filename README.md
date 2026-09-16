@@ -3,10 +3,10 @@
 Five days (full time) / ten days (part time). Solo project, mandatory presentation
 at the end.
 
-This repo is your starting point. **Fork it once**, work in your fork, and merge
-every change to `main` through a Pull Request. Keep the fork public, and do not add
-your instructors as collaborators. They read it from the outside, the same way
-anyone else would.
+This repo is a WBS CODING SCHOOL template. **Use this template** (the green
+button on GitHub) to create your own repo, and merge every change to `main`
+through a Pull Request. Keep your repo public, and do not add your instructors
+as collaborators. They read it from the outside, the same way anyone else would.
 
 You are building a diary that lives in your browser. The homepage lists your
 entries newest-first as cards with a preview image, a date and a title, and
@@ -21,8 +21,8 @@ Render.
 Four stages. Each stage names what ends it, which is the part easy to lose sight
 of from the inside.
 
-1. **Fork it, clone it, `npm install`, run `/onboard`.** Ends when the check
-   passes and `npm run dev` serves you a page.
+1. **Create your repo from this template, clone it, `npm install`, run
+   `/onboard`.** Ends when the check passes and `npm run dev` serves you a page.
 2. **Pick a task, cut a branch.** `git switch -c <task-id>-<short-name>`. Ends
    when you have a branch for the work instead of committing to `main`.
 3. **Write it, commit it, explain it.** Ends when the sign-off is recorded. It
@@ -34,7 +34,7 @@ of from the inside.
 
 | id | what it asks for |
 | --- | --- |
-| FR001 | Your fork stays public, and all the code lives in it. Do not add instructors as collaborators. |
+| FR001 | Your repo stays public, and all the code lives in it. Do not add instructors as collaborators. |
 | FR002 | Every change reaches `main` through a Pull Request, including your own solo ones. |
 | FR003 | React and Vite. **Already done.** This repo is a working Vite and React app: `npm install`, then `npm run dev`. |
 | FR004 | Tailwind via npm. **Already done.** Tailwind v4 is installed and wired into Vite; write classes and they work. |
@@ -185,7 +185,7 @@ This repo ships four of those files: `App.jsx`, `EntryCard.jsx`, `EntryList.jsx`
 and the Vite entry point. The rest you create, named however you decide.
 
 Keep your own notes wherever you like, and turn them into GitHub Issues on your
-fork once they firm up. Ask for help if you are stuck for more than 30 minutes, and
+repo once they firm up. Ask for help if you are stuck for more than 30 minutes, and
 use the daily stand-ups.
 
 ## Running it
